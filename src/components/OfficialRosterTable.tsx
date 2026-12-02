@@ -244,7 +244,7 @@ export const OfficialRosterTable: React.FC<Props> = ({
                   rowSpan={2}
                   className="border border-black px-1 py-1 font-bold text-center align-middle w-[75px] min-w-[70px]"
                 >
-                  ลายมือชื่อ
+                  หมายเหตุ
                 </th>
               </tr>
 
